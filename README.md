@@ -1,5 +1,5 @@
 # DSA-Lab-Undergrad
-This is a lab report for Data Structure and Algorithim using C and C++.
+Learniong Data Structure and Algorithim using C and C++.
 It is based on IOE syllabus.
 
 This repo contains solutions to DSA problems:
